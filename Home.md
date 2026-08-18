@@ -12,9 +12,17 @@ Here is my text.
 
 ### Heading 3
 
-![video link](https://www.youtube.com/watch?v=2e9_jfzFr0g&list=RD2e9_jfzFr0g&start_radio=1)
+[youtube video](https://www.youtube.com/watch?v=2e9_jfzFr0g&list=RD2e9_jfzFr0g&start_radio=1)
+
 
 #### Heading 4
+
+<div align=”left”>
+		<a href=”https://www.youtube.com/watch?v=2e9_jfzFr0g”>
+				<img src=https://img.youtube.com/vi/2e9_jfzFr0g/o.jpg”style=”width:100%;”>
+		</a>
+</div>
+
 
 ##### Heading 5
 
